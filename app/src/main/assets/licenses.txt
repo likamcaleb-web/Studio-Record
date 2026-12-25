@@ -1,0 +1,30 @@
+Studio Record — Open-Source Software & License Notices
+========================================================
+
+All audio processing and neural-network speech noise reduction in Studio Record runs 100% locally and offline on your device. No audio leaves your phone.
+
+1. FFmpeg (via ffmpeg-kit-audio 8.1.9)
+   Coordinate: dev.ffmpegkit-maintained:ffmpeg-kit-audio:8.1.9
+   License: GNU Lesser General Public License v3.0 (LGPL-3.0)
+   Project: https://ffmpeg.org / https://github.com/arthenica/ffmpeg-kit
+   Notes: Dynamically linked native shared libraries (.so) are bundled inside the APK in compliance with LGPL-3.0. This build excludes GPL-only components.
+
+2. Included Audio Codecs inside FFmpegKit Audio
+   - LAME (libmp3lame) — LGPL v2.0+ (MP3 encoding/decoding)
+   - libvorbis / libogg — BSD-3-Clause (OGG Vorbis encoding/decoding)
+   - libopus — BSD-3-Clause (Opus encoding/decoding)
+   - libsoxr — LGPL v2.1+ (high-quality audio resampling)
+   - Native FFmpeg FLAC, AAC, and PCM codecs — LGPL v2.1+/v3.0
+
+3. RNNoise (via rnnoise-kmp 1.0.2-fixed.0.2.0)
+   Coordinate: cn.enaium.rnnoise:rnnoise-kmp:1.0.2-fixed.0.2.0
+   License: BSD-3-Clause License
+   Original Project: Xiph.Org Foundation — https://github.com/xiph/rnnoise
+   Kotlin/Android Bindings: https://github.com/Enaium/rnnoise-kmp
+   Notes: Uses the bundled pre-trained recurrent neural network weights inside librnnoise_jni.so for offline speech noise suppression and Voice Activity Detection (VAD).
+
+4. Android Jetpack, Compose, Room, and DataStore
+   License: Apache License 2.0
+   Copyright (C) The Android Open Source Project
+
+Redistribution and use in source and binary forms, with or without modification, are permitted subject to the respective license terms listed above.

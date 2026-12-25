@@ -1,0 +1,6 @@
+{
+  "name": "Studio Record",
+  "description": "Professional offline audio recording, real-time waveform studio, library, and editing app.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
